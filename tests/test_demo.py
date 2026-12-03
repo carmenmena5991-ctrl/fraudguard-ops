@@ -26,10 +26,12 @@ print(json.dumps({"demo": config.DEMO, "llm": config.llm_enabled(), "modelo": ri
 
 
 def test_demo_completa(tmp_path):
-    env = {**os.environ, "FRAUDGUARD_DATA_DIR": str(DEMO), "FRAUDGUARD_AUDIT_DB": str(tmp_path / "demo.sqlite"), "FRAUDGUARD_LLM": "off",
+    env = {**os.environ, "FRAUDGUARD_DATA_DIR": str(DEMO), "FRAUDGUARD_AUDIT_DB": str(tmp_path / "demo.sqlite"),
            "PYTHONPATH": str(ROOT / "src")}
-    for k in ("FRAUDGUARD_LLM", "FRAUDGUARD_DB_URL", "MLFLOW_TRACKING_URI", "OPENROUTER_API_KEY"):
+    for k in ("FRAUDGUARD_DB_URL", "MLFLOW_TRACKING_URI", "OPENROUTER_API_KEY"):
         env.pop(k, None)
+    # Explícito: load_dotenv no pisa variables ya definidas, así la clave del .env no activa el LLM real.
+    env["FRAUDGUARD_LLM"] = "off"
     out = subprocess.run([sys.executable, "-c", SCRIPT], env=env, capture_output=True, text=True, check=True)
     res = json.loads(out.stdout.strip().splitlines()[-1])
     assert res["demo"] is True and res["llm"] is False and res["modelo"] is True
