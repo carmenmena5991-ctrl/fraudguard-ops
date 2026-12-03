@@ -139,7 +139,3 @@ config/rules.json  umbrales y pesos de reglas (calibrables sin tocar código)
 scripts/           registrar_modelo.py, evaluate.py, data_prep auxiliares, estado_demo.sh
 ```
 
-Basado en [FraudGuard MultiAgent](https://github.com/carmenmena5991-ctrl/fraudguard_multiagent)
-(Data Science at Work), llevado a producción con lo trabajado en los laboratorios de Product
-Development: Airflow, DVC y MLflow (Lab 1), servicio FastAPI con PostgreSQL y reentrenamiento (Lab 2)
-y LangChain con OpenRouter y trazas en MLflow (Lab 3).
