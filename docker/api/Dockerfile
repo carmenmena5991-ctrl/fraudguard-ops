@@ -19,6 +19,7 @@ COPY src/ /app/src/
 COPY config/ /app/config/
 COPY demo/ /app/demo/
 COPY scripts/ /app/scripts/
+COPY evaluacion/ /app/evaluacion/
 COPY tests/ /app/tests/
 COPY pyproject.toml /app/
 

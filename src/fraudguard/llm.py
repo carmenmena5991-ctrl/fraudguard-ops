@@ -42,7 +42,7 @@ def fabrica_openrouter(modelo: str, schema: type, max_tokens: int):
         max_retries=1,
         app_title="FraudGuard Ops",
     )
-    return llm.with_structured_output(schema, method="function_calling", include_raw=True)
+    return llm.with_structured_output(schema, method=config.metodo_salida_estructurada(modelo), include_raw=True)
 
 
 class LLMClient:

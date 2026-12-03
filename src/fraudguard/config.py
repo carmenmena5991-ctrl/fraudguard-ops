@@ -45,6 +45,14 @@ LLM_MODELO_RESPALDO = os.getenv("FRAUDGUARD_MODELO_RESPALDO", "anthropic/claude-
 # Timeout por intento. Los reintentos los hace LLMClient para que queden en la bitácora.
 LLM_TIMEOUT_S = float(os.getenv("FRAUDGUARD_LLM_TIMEOUT_S", "45"))
 LLM_MAX_RETRIES = int(os.getenv("FRAUDGUARD_LLM_MAX_RETRIES", "1"))
+# Método de salida estructurada. function_calling fuerza la herramienta (tool_choice) y funciona en la
+# mayoría; algunos modelos no aceptan tool_choice forzado (Claude Sonnet 5.5 vía OpenRouter responde
+# 400) y usan json_schema (response_format). Se puede forzar con FRAUDGUARD_SO_METODO.
+METODO_SO_POR_MODELO = {"anthropic/claude-sonnet-5.5": "json_schema"}
+
+
+def metodo_salida_estructurada(modelo: str) -> str:
+    return os.getenv("FRAUDGUARD_SO_METODO") or METODO_SO_POR_MODELO.get(modelo, "function_calling")
 
 # --- MLflow ---
 MLFLOW_TRACKING_URI = os.getenv("MLFLOW_TRACKING_URI", "")
