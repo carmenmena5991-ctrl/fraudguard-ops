@@ -10,6 +10,7 @@
 """
 from __future__ import annotations
 
+import contextvars
 import json
 from concurrent.futures import ThreadPoolExecutor
 from typing import Optional
@@ -65,10 +66,11 @@ class ClasificadorAgent(BaseAgent[AuditorOutput, ClasificadorOutput]):
             n = cfg["max_casos_por_llamada_llm"]
             lotes = [gris[i:i + n] for i in range(0, len(gris), n)]
             # Los lotes son independientes: se envían en paralelo para cumplir el KPI de < 2 min por alerta.
+            # Cada hilo recibe una copia del contexto para que las trazas de MLflow queden dentro del corte.
             with ThreadPoolExecutor(max_workers=min(len(lotes), cfg.get("max_llamadas_paralelas_llm", 4))) as ex:
-                resultados = list(ex.map(
-                    lambda lote: self.llm.parse(self.nombre, SYSTEM_PROMPT, _prompt_casos(data, lote),
-                                                LoteDictamenesLLM), lotes))
+                futuros = [ex.submit(contextvars.copy_context().run, self.llm.parse, self.nombre, SYSTEM_PROMPT,
+                                     _prompt_casos(data, lote), LoteDictamenesLLM) for lote in lotes]
+                resultados = [f.result() for f in futuros]
             for lote, res in zip(lotes, resultados):
                 if res:
                     ids_lote = {c.cliente_id for c in lote}
