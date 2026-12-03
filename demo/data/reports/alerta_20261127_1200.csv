@@ -1,0 +1,8 @@
+id_alerta,corte,transaction_id,fecha_hora,cliente_id,tarjeta_id,monto,producto,tipo_tarjeta,red_tarjeta,region,distancia,dominio_email,tipo_dispositivo,dispositivo_id
+ALR-20261127-1200,12:00,9003382,2026-11-27 09:00:50,f11f6a1ab2f84c79,11deabcc42ce6341,558.74,S,debit,mastercard,132.0,,protonmail.com,desktop,69749bac702ac177
+ALR-20261127-1200,12:00,9003378,2026-11-27 09:50:17,98f20bbb2cf2770b,bc54b2763e146d41,169.98,W,debit,visa,121.0,,hotmail.com,mobile,
+ALR-20261127-1200,12:00,9003379,2026-11-27 09:50:44,98f20bbb2cf2770b,bc54b2763e146d41,172.18,W,debit,visa,121.0,,hotmail.com,mobile,
+ALR-20261127-1200,12:00,9003383,2026-11-27 10:18:12,f11f6a1ab2f84c79,11deabcc42ce6341,290.36,S,debit,mastercard,132.0,,protonmail.com,mobile,69749bac702ac177
+ALR-20261127-1200,12:00,9003380,2026-11-27 10:18:15,98f20bbb2cf2770b,bc54b2763e146d41,198.18,W,debit,visa,121.0,,hotmail.com,mobile,
+ALR-20261127-1200,12:00,9003384,2026-11-27 10:27:00,f11f6a1ab2f84c79,11deabcc42ce6341,318.13,S,debit,mastercard,132.0,,protonmail.com,mobile,69749bac702ac177
+ALR-20261127-1200,12:00,9003385,2026-11-27 11:10:45,f11f6a1ab2f84c79,11deabcc42ce6341,319.45,S,debit,mastercard,132.0,2.0,protonmail.com,desktop,69749bac702ac177

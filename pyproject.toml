@@ -1,0 +1,10 @@
+[project]
+name = "fraudguard-ops"
+version = "1.0.0"
+description = "Triaje multiagente de alertas de fraude en producción: FastAPI + Airflow + MLflow + LangChain/OpenRouter + Docker"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

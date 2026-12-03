@@ -1,0 +1,24 @@
+# Versiones fijas (probadas juntas). scikit-learn debe coincidir con la versión que entrenó el
+# modelo (data_prep) para que el joblib/MLflow cargue igual.
+pandas==3.1.1
+numpy==2.5.5
+pyarrow==25.0.1
+scikit-learn==1.9.1
+joblib==1.6.0
+mlflow==3.17.2
+# Agentes con LLM (Lab 3)
+langchain==1.5.2
+langchain-core==1.8.5
+langchain-openrouter==0.3.0
+openrouter==1.3.212
+# Servicio
+fastapi==0.165.0
+uvicorn==0.55.0
+python-multipart==0.0.22
+pydantic==2.14.4
+sqlalchemy==2.0.45
+psycopg[binary]==3.3.5
+python-dotenv==1.2.4
+# Pruebas
+pytest==9.2.0
+httpx==0.29.0

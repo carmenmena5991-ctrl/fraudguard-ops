@@ -1,0 +1,18 @@
+id_alerta,corte,transaction_id,fecha_hora,cliente_id,tarjeta_id,monto,producto,tipo_tarjeta,red_tarjeta,region,distancia,dominio_email,tipo_dispositivo,dispositivo_id
+ALR-20261126-1200,12:00,9002581,2026-11-26 09:05:06,5afdac572bb8543c,f1ab98af50eb44e1,58.41,C,debit,visa,376.0,,anonymous.com,mobile,9eee1edcbf05bf61
+ALR-20261126-1200,12:00,9002572,2026-11-26 09:18:58,c09dcce0ceaeb37b,bb30db353a55ec0d,17.24,H,debit,american express,391.0,,anonymous.com,mobile,c2cc2714a1528b6d
+ALR-20261126-1200,12:00,9002582,2026-11-26 09:20:02,5afdac572bb8543c,f1ab98af50eb44e1,36.67,C,debit,visa,376.0,7.0,anonymous.com,desktop,9eee1edcbf05bf61
+ALR-20261126-1200,12:00,9002583,2026-11-26 09:20:13,5afdac572bb8543c,f1ab98af50eb44e1,19.49,C,debit,visa,376.0,,anonymous.com,desktop,9eee1edcbf05bf61
+ALR-20261126-1200,12:00,9002584,2026-11-26 09:37:42,5afdac572bb8543c,f1ab98af50eb44e1,13.69,C,debit,visa,376.0,29.0,anonymous.com,mobile,9eee1edcbf05bf61
+ALR-20261126-1200,12:00,9002585,2026-11-26 09:54:56,5afdac572bb8543c,f1ab98af50eb44e1,12.81,C,debit,visa,376.0,,anonymous.com,mobile,9eee1edcbf05bf61
+ALR-20261126-1200,12:00,9002573,2026-11-26 10:01:51,c09dcce0ceaeb37b,bb30db353a55ec0d,13.46,H,debit,american express,391.0,,anonymous.com,mobile,c2cc2714a1528b6d
+ALR-20261126-1200,12:00,9002574,2026-11-26 10:07:19,c09dcce0ceaeb37b,bb30db353a55ec0d,24.42,H,debit,american express,391.0,,anonymous.com,desktop,c2cc2714a1528b6d
+ALR-20261126-1200,12:00,9002586,2026-11-26 10:16:11,5afdac572bb8543c,f1ab98af50eb44e1,12.16,C,debit,visa,376.0,17.0,anonymous.com,desktop,9eee1edcbf05bf61
+ALR-20261126-1200,12:00,9002576,2026-11-26 10:21:08,5b70d4a13e2efa14,b954e6163bd02b12,54.59,W,debit,visa,539.0,1.0,icloud.com,mobile,
+ALR-20261126-1200,12:00,9002577,2026-11-26 10:27:38,5b70d4a13e2efa14,b954e6163bd02b12,65.9,W,debit,visa,539.0,13.0,icloud.com,mobile,
+ALR-20261126-1200,12:00,9002587,2026-11-26 10:52:12,5afdac572bb8543c,f1ab98af50eb44e1,22.5,C,debit,visa,376.0,,anonymous.com,desktop,9eee1edcbf05bf61
+ALR-20261126-1200,12:00,9002578,2026-11-26 10:58:40,5b70d4a13e2efa14,b954e6163bd02b12,44.54,W,debit,visa,539.0,,icloud.com,desktop,
+ALR-20261126-1200,12:00,9002579,2026-11-26 11:03:25,5b70d4a13e2efa14,b954e6163bd02b12,59.28,C,debit,visa,539.0,,icloud.com,desktop,
+ALR-20261126-1200,12:00,9002588,2026-11-26 11:18:14,5afdac572bb8543c,f1ab98af50eb44e1,31.58,C,debit,visa,376.0,33.0,anonymous.com,mobile,9eee1edcbf05bf61
+ALR-20261126-1200,12:00,9002589,2026-11-26 11:45:20,5afdac572bb8543c,f1ab98af50eb44e1,34.23,C,debit,visa,376.0,7.0,anonymous.com,mobile,9eee1edcbf05bf61
+ALR-20261126-1200,12:00,9002590,2026-11-26 11:53:45,5afdac572bb8543c,f1ab98af50eb44e1,17.05,C,debit,visa,376.0,5.0,anonymous.com,desktop,9eee1edcbf05bf61

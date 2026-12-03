@@ -1,0 +1,33 @@
+{
+ "clientes": [
+  "c9f35f3a24bc75ef",
+  "cacad30a742b18aa",
+  "18e06615af6c22ef",
+  "4bdb66c2993de687",
+  "7a2bc163e50e5783",
+  "cee6d5d92fb71bad",
+  "2b69c3e093768399",
+  "b7d46bad8a1e1cc4",
+  "e92c84eec14e0267"
+ ],
+ "tarjetas": [
+  "9a83f28d7c197dcc",
+  "4ce672cac36cee65",
+  "29027c7b6ad092ba",
+  "909b27e5ab63c1a5",
+  "a82b46d77b438cc9",
+  "9c1ca12240dfb72c"
+ ],
+ "dispositivos": [
+  "1f033ccfef75d75d",
+  "16a09988a42cb0b6",
+  "3506f3294f0087b2",
+  "ab94e8b5e19e9b79"
+ ],
+ "dominios_email_riesgo": [
+  "anonymous.com",
+  "protonmail.com",
+  "mail.com"
+ ],
+ "tasa_fraude_global_historica": 0.035
+}
